@@ -378,9 +378,9 @@
     "operationId": "video:083a4db46bdfda805aff12a2d1b14a120a6e6f4235695c4f4311fe8b2da682cc",
     "sha256": "083a4db46bdfda805aff12a2d1b14a120a6e6f4235695c4f4311fe8b2da682cc",
     "sequence": 14,
-    "status": "cdn-pending",
+    "status": "complete",
     "sourceStatus": "complete",
-    "cdnStatus": "pending",
+    "cdnStatus": "published",
     "title": "085b4082d58d620d3df69f27bdcfd15c",
     "originalName": "085b4082d58d620d3df69f27bdcfd15c.mp4",
     "filename": "014-085b4082d58d620d3df69f27bdcfd15c.mp4",
@@ -400,11 +400,11 @@
     },
     "path": "video/014-085b4082d58d620d3df69f27bdcfd15c.mp4",
     "cdnPath": "/video/014-085b4082d58d620d3df69f27bdcfd15c.mp4",
-    "url": null,
+    "url": "https://jingyan-media-cdn.jingyancdn.workers.dev/video/014-085b4082d58d620d3df69f27bdcfd15c.mp4",
     "createdAt": "2026-12-24T23:05:59.612Z",
     "sourceCompletedAt": "2026-12-24T23:06:05.359Z",
-    "cdnPublishedAt": null,
-    "uploadedAt": null,
+    "cdnPublishedAt": "2026-12-24T23:06:15.363Z",
+    "uploadedAt": "2026-12-24T23:06:15.363Z",
     "uploader": null
   }
 ]
