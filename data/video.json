@@ -372,5 +372,39 @@
     "cdnPublishedAt": "2026-10-07T07:11:22.697Z",
     "uploadedAt": "2026-10-07T07:11:22.697Z",
     "uploader": null
+  },
+  {
+    "id": "video-000014",
+    "operationId": "video:083a4db46bdfda805aff12a2d1b14a120a6e6f4235695c4f4311fe8b2da682cc",
+    "sha256": "083a4db46bdfda805aff12a2d1b14a120a6e6f4235695c4f4311fe8b2da682cc",
+    "sequence": 14,
+    "status": "pending",
+    "sourceStatus": "pending",
+    "cdnStatus": "pending",
+    "title": "085b4082d58d620d3df69f27bdcfd15c",
+    "originalName": "085b4082d58d620d3df69f27bdcfd15c.mp4",
+    "filename": "014-085b4082d58d620d3df69f27bdcfd15c.mp4",
+    "type": "video",
+    "format": "mp4",
+    "sizeMB": 10.718,
+    "repository": {
+      "id": "video-01",
+      "name": "jingyan-video-01",
+      "fullName": "JINGTING0714/jingyan-video-01"
+    },
+    "source": {
+      "repositoryId": "video-01",
+      "repo": "JINGTING0714/jingyan-video-01",
+      "branch": "main",
+      "path": "video/014-085b4082d58d620d3df69f27bdcfd15c.mp4"
+    },
+    "path": "video/014-085b4082d58d620d3df69f27bdcfd15c.mp4",
+    "cdnPath": "/video/014-085b4082d58d620d3df69f27bdcfd15c.mp4",
+    "url": null,
+    "createdAt": "2026-12-24T23:05:59.612Z",
+    "sourceCompletedAt": null,
+    "cdnPublishedAt": null,
+    "uploadedAt": null,
+    "uploader": null
   }
 ]
