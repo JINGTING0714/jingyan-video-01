@@ -378,7 +378,7 @@
     "operationId": "video:083a4db46bdfda805aff12a2d1b14a120a6e6f4235695c4f4311fe8b2da682cc",
     "sha256": "083a4db46bdfda805aff12a2d1b14a120a6e6f4235695c4f4311fe8b2da682cc",
     "sequence": 14,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "085b4082d58d620d3df69f27bdcfd15c",
